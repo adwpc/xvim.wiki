@@ -24,3 +24,9 @@ Welcome to the vim wiki!
     cd ~/.vim/plugged/YouCompleteMe/
     git submodule update --init --recursive
     ./install.sh --all
+### 3. vim-go not work:
+   * you need set $GOROOT $GOPATH $GOBIN
+   * and try:
+
+    vim
+    :GoInstallBinaries
