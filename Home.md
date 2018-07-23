@@ -17,9 +17,11 @@ Welcome to the vim wiki!
    * :cs f t XXX not work
    
    try:
-   * ubuntu: sudo apt-get install cscope
-   * mac: brew install cscope
-   * centos: sudo yum install cscope
+   ```
+   ubuntu: sudo apt-get install cscope
+   mac: brew install cscope
+   centos: sudo yum install cscope
+   ```
 ### 2. ycm not work:
    try:
     
