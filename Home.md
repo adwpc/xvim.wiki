@@ -30,3 +30,5 @@ Welcome to the vim wiki!
 
     vim
     :GoInstallBinaries
+### 4. tagbar not work:
+   * install ctags,e.g. sudo yum install ctags
