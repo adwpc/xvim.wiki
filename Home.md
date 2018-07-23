@@ -34,6 +34,6 @@ Welcome to the vim wiki!
     :GoInstallBinaries
 ### 4. tagbar not work:
    * install ctags
-     centos: sudo yum install ctags
+     ```centos: sudo yum install ctags
      ubuntu: sudo apt-get install ctags
-     mac: brew install ctags
+     mac: brew install ctags```
