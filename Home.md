@@ -2,7 +2,8 @@ Welcome to the vim wiki!
 ## supported system
 * mac
 * ubuntu
-* other linux
+* centos
+* other linux system
 ## question
 ### 0. make sure vim version >= 8.0
    ubuntu try:
@@ -16,8 +17,9 @@ Welcome to the vim wiki!
    * :cs f t XXX not work
    
    try:
-   * sudo apt-get install cscope
-   * brew install cscope
+   * ubuntu: sudo apt-get install cscope
+   * mac: brew install cscope
+   * centos: sudo yum install cscope
 ### 2. ycm not work:
    try:
     
@@ -31,4 +33,7 @@ Welcome to the vim wiki!
     vim
     :GoInstallBinaries
 ### 4. tagbar not work:
-   * install ctags,e.g. sudo yum install ctags
+   * install ctags
+     centos: sudo yum install ctags
+     ubuntu: sudo apt-get install ctags
+     mac: brew install ctags
