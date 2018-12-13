@@ -42,7 +42,7 @@ Welcome to the vim wiki!
      mac: brew install ctags
      ```
 ### 5. how to close cpp error check:
-   * open plugin
+   * open plugin.vim
      ```
      let g:ycm_show_diagnostics_ui = 0
      ```
