@@ -43,6 +43,6 @@ Welcome to the vim wiki!
      ```
 ### 5. how to close cpp error check:
     * open
-    ```
-    let g:ycm_show_diagnostics_ui = 0
-    ```
+     ```
+     let g:ycm_show_diagnostics_ui = 0
+     ```
